@@ -1,0 +1,11 @@
+{
+  "lsa_components": 6,
+  "explained_variance": 0.7680354171632935,
+  "clusters": 3,
+  "silhouette_cosine": 0.7509426138692181,
+  "nmf_topics": 21,
+  "topic_assignments": 1902,
+  "mapped_topic_share": 0.5714285714285714,
+  "chunk_method_agreement": 0.2334384858044164,
+  "distinctive_phrase_scope": "Chinese-language reports only"
+}

@@ -1,0 +1,18 @@
+{
+  "model_requested": "lexical-audited",
+  "model_used": "lexical-audited",
+  "random_seed": 42,
+  "registered_documents": 33,
+  "available_documents": 33,
+  "core_documents": 13,
+  "sampled_chunks": 3302,
+  "text_quality_pass": 32,
+  "top_score_company": "日立中国",
+  "mean_claim_evidence_gap": 0.11004840607419486,
+  "limitations": [
+    "Scores describe disclosure quality, not real-world ESG performance.",
+    "Mitsubishi Electric China and Honda China portals expose group-level rather than China-boundary reports.",
+    "Nissan China, BYD, and Shanghai Electric standalone reports were not included when official files were not reliably downloadable.",
+    "Manual validation columns are exported blank for reviewer completion; model confidence is reported separately."
+  ]
+}

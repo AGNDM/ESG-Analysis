@@ -1,0 +1,21 @@
+[project]
+name = "esg-semantic-analysis"
+version = "0.1.0"
+description = "Reproducible multilingual semantic analysis of ESG reports"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+  "matplotlib>=3.9",
+  "ipykernel>=6.29",
+  "nbclient>=0.10",
+  "nbformat>=5.10",
+  "numpy>=1.26",
+  "pandas>=2.2",
+  "pymupdf>=1.24",
+  "reportlab>=4.2",
+  "scikit-learn>=1.5",
+  "jieba>=0.42.1",
+  "python-docx>=1.2.0",
+]
+
+[tool.uv]
+package = false

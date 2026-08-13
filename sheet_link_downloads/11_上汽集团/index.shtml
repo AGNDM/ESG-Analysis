@@ -1,0 +1,73 @@
+<!doctype html>
+<html>
+<head>
+﻿<meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="format-detection" content="telephone=no,email=no,address=no">
+    <meta name="Keywords" content="上海汽车集团股份有限公司,上汽集团,SAICMOTOR,600104" />
+    <meta name="Description" content="上海汽车集团股份有限公司（简称“上汽集团”，股票代码600104）作为国内规模领先的汽车上市公司，努力把握产业发展趋势，加快创新转型，正在从传统的制造型企业，向为消费者提供移动出行服务与产品的综合供应商发展。" />
+    <title>上汽集团官网</title>
+
+    <link rel="stylesheet" href="/chinese/css/global.css" />
+    <!--[if lt IE 9]>
+    <link rel="stylesheet" href="/chinese/css/ie.css" />
+    <![endif]-->
+    <!-- tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-H9PXF13DXJ"></script>
+    <script>
+	window.dataLayer = window.dataLayer || []; 
+	function gtag(){dataLayer.push(arguments);} 
+	gtag('js', new Date()); 
+	
+	gtag('config', 'G-H9PXF13DXJ'); 
+    </script>
+
+</head>
+<body>
+<div class="header">
+  <div class="section">
+    <h1 class="logo"><a href="/chinese/index.shtml" title="上汽集团">上汽集团</a></h1>
+    <div class="share"> <span class="ico-text"><a href="/chinese/index.shtml" title="上汽集团官网">上汽集团官网</a></span> <span class="ico ico-weixin"><span class="code-weixin"></span></span> <a href="http://weibo.com/saicmotor" class="ico ico-weibo" target="_blank"></a> <span class="ico-text"><a href="/english/index.shtml" title="ENGLISH">ENGLISH</a></span> </div>
+  </div>
+</div>
+ 
+<div class="site-nav">
+	<div class="section">
+		<ul>
+			<li><a href="/chinese/index.shtml" title="首页">首页</a></li>
+			<li><a href="/chinese/gsgk/gsjs/index.shtml" title="公司概况">公司概况</a></li>
+			<li><a href="/chinese/xwzx/index.shtml" title="新闻中心">新闻中心</a></li>
+			<li><a href="/chinese/rlzy/index.html" title="人才招聘" target="_blank">人才招聘</a></li>
+			<li><a href="/chinese/tzzgx/index.shtml" title="投资者关系">投资者关系</a></li>
+			<li class="active"><a href="/chinese/esg/index.shtml" title="ESG可持续发展">ESG可持续发展</a></li>
+			<li><a href="/chinese/xxgk/index.shtml" title="信息公开">信息公开</a></li>
+		</ul>
+	</div>
+</div>
+<div class="wrap">
+  <div class="data-social">
+    <div class="social-title">
+      <h2>ESG可持续发展</h2>
+    </div>
+    <div class="social-desc">
+      <p>从2024年起，上汽集团按照监管要求披露年度企业ESG可持续发展报告。</p>
+      <p>为减少纸张使用以及油墨印刷对环境的污染，本报告以PDF电子文件形式发布，</p>
+      <p>读者可从上海证券交易所网站（<a href="http://www.sse.com.cn/" title="">www.sse.com.cn</a>）或上汽集团网站（<a href="http://www.saicmotor.com/" title="">www.saicmotor.com</a>）下载阅读。</p>
+    </div>
+    <div class="social-items">
+        <div class="only-pic" align="center"><a href="/chinese/download/esg/2025.pdf" target="_blank"><img src="/chinese/images/esg/2025.gif" alt="" /></a></div>
+        <div class="only-pic" align="center"><a href="/chinese/download/esg/2024.pdf" target="_blank"><img src="/chinese/images/esg/2024.gif" alt="" /></a></div>
+      <div class="only-pic" align="center"><a href="/chinese/download/esg/2023.pdf" target="_blank"><img src="/chinese/images/esg/2023.gif" alt="" /></a></div>
+      
+    </div>
+  </div>
+  <p align="center"><a href="/chinese/qyshzrbg/index.shtml" target="_blank"><img src="/chinese/images/wqsz.jpg" alt="" /></a></p>
+</div>
+<div class="footer">
+	<div class="section">
+		<div class="footer-nav"><a href="/chinese/fzlm/flsm/index.shtml" title="法律声明">法律声明</a><span class="sep">|</span><a href="/chinese/fzlm/flsm/index.shtml" title="网站地图">网站地图</a><span class="sep">|</span><a href="/chinese/fzlm/flsm/index.shtml" title="联系我们">联系我们</a><span class="copyright">©2026 上海汽车集团股份有限公司 版权所有</span></div>
+		<div class="footer-icp"><img src="/chinese/images/sign.gif" alt="" /><span class="icp"><a href="https://beian.miit.gov.cn" target="_blank">沪ICP备15019110号-2</a></span><img src="/chinese/images/police.png" alt="" /><span class="icp"><a href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=31010602000156" target="_blank">沪公网安备 31010602000156号</a></span></div>
+	</div>
+</div>
+</body>
+</html>

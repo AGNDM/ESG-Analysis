@@ -1,0 +1,22 @@
+﻿language,topic_id,topic_label,top_terms,mapped_audited_theme,anchor_overlap,topic_mass
+en,0,are / employees / fanuc / their / these,are | employees | fanuc | their | these | who | working | also | can | have | work | support,员工与职业安全,1,15.059056027657588
+en,1,governance / data / social / contents / honda,governance | data | social | contents | honda | esg | policy | editorial | disclosures | general | environment | report,数据安全与隐私,2,15.434272857497675
+en,2,use / energy / products / from / emissions,use | energy | products | from | emissions | reduction | power | water | consumption | resources | solutions | such,气候与能源,2,23.127163426492324
+en,3,society / sustainable / will / through / social,society | sustainable | will | through | social | realize | challenges | contribute | value | initiatives | realization | comfortable,未映射/新兴主题,0,18.28461945409014
+en,4,mitsubishi / electric / group / japan / companies,mitsubishi | electric | group | japan | companies | overseas | initiatives | materiality | from | employees | activities | corporate,员工与职业安全,1,15.52088253554787
+en,5,sustainability / report / committee / director / representative,sustainability | report | committee | director | representative | president | website | directors | fanuc | information | important | policies,未映射/新兴主题,0,12.649244697469191
+en,6,management / business / safety / panasonic / substances,management | business | safety | panasonic | substances | compliance | health | chemical | group | company | its | based,员工与职业安全,1,24.593623350616774
+ja,0,ステナビ / ナビリテ / テナビ / ナビ / テナビリ,ステナビ | ナビリテ | テナビ | ナビ | テナビリ | ナビリ | ビリテ | ビリティ | ビリ | サステナ | ステナ | サステ,未映射/新兴主题,0,8.544542760918818
+ja,1,てい / ます / るこ / ること / して,てい | ます | るこ | ること | して | ていま | いま | ています | います | です | した | さま,未映射/新兴主题,0,19.44951514745823
+ja,2,サス / テナ / サステ / ステナ / サステナ,サス | テナ | サステ | ステナ | サステナ | ナビ | テナビ | ナビリ | ビリ | テナビリ | ステナビ | ナビリテ,未映射/新兴主题,0,13.626674747910467
+ja,3,エネ / ギー / ルギー / ルギ / ネル,エネ | ギー | ルギー | ルギ | ネル | エネル | エネルギ | ネルギ | ネルギー | 削減 | 排出 | ュー,气候与能源,10,13.079433755700466
+ja,4,プライ / スク / リスク / リス / プラ,プライ | スク | リスク | リス | プラ | 情報 | セキュ | セキ | ライ | ュリ | キュリ | セキュリ,数据安全与隐私,6,17.51335342057685
+ja,5,トロ / モー / コントロ / ントロ / ントロー,トロ | モー | コントロ | ントロ | ントロー | コント | トロー | 利益 | ンコン | ンコント | ョンコ | ョンコン,未映射/新兴主题,0,9.07644010213492
+ja,6,従業 / 業員 / 従業員 / 日立 / ーシ,従業 | 業員 | 従業員 | 日立 | ーシ | ーバ | ョン | して | ショ | バル | ローバ | います,员工与职业安全,3,17.761950446724967
+zh,0,日立 / 中国 / 社会 / 环境 / 活动,日立 | 中国 | 社会 | 环境 | 活动 | 事业 | 发展 | 持续 | 松下 | 目标 | 企业 | 推进,未映射/新兴主题,0,23.65598591334191
+zh,1,股东 / 净利润 / 归属于 / 上市公司 / 分红,股东 | 净利润 | 归属于 | 上市公司 | 分红 | 金红利 | 股派 | 含税 | 发现 | 金额 | 人民币 | 当期,未映射/新兴主题,0,8.745980455467544
+zh,2,风险 / 供应商 / 评估 / 质量 / 要求,风险 | 供应商 | 评估 | 质量 | 要求 | 识别 | 供应链 | 合规 | 管控 | 流程 | 制定 | 开展,供应链尽责,2,38.65625107689831
+zh,3,时代 / 宁德 / 治理 / 社会 / esg,时代 | 宁德 | 治理 | 社会 | esg | 环境 | 科技股份 | 新能源 | 关于 | 有限公司 | 经营 | 发展,气候与能源,1,19.701759640453812
+zh,4,领航 / 智造 / 共荣 / 匠心 / 行稳,领航 | 智造 | 共荣 | 匠心 | 行稳 | 致远 | 为本 | 担当 | 和谐 | 固本 | 上汽 | 成长,未映射/新兴主题,0,14.680822813555057
+zh,5,员工 / 培训 / 安全 / 职业 / 健康,员工 | 培训 | 安全 | 职业 | 健康 | 提供 | 开展 | 发展 | 女性 | 组织 | 全体 | 岗位,员工与职业安全,5,27.08041091135167
+zh,6,产品 / 技术 / 实现 / 智能 / 提升,产品 | 技术 | 实现 | 智能 | 提升 | 研发 | 系统 | 推动 | 绿色 | 能源 | 领域 | 解决方案,气候与能源,1,35.05119185110213
